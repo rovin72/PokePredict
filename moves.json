@@ -1,0 +1,2424 @@
+{
+    "fire punch": {
+        "type": "fire",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp": 24    
+    },
+    "ice punch": {
+        "type": "ice",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp": 24    
+    },
+    "thunder punch": {
+        "type": "electric",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp": 24    
+    },
+    "roost": {
+        "type": "flying",
+        "category": "status",
+        "power": 0,
+        "accuracy": 0,
+        "pp": 8    
+    },
+    "earth power": {
+        "type": "ground",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp": 16    
+    },
+    "shadow claw": {
+        "type": "ghost",
+        "category": "physical",
+        "power": 70,
+        "accuracy": 100,
+        "pp": 24    
+    },
+    "earthquake": {
+        "type": "ground",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp": 16    
+    },
+    "stone edge": {
+        "type": "rock",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 80,
+        "pp": 8    
+    },
+    "sludge bomb": {
+        "type": "poison",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp": 16    
+    },
+    "dragon dance": {
+        "type": "dragon",
+        "category": "status",
+        "power": 0,
+        "accuracy": 0,
+        "pp": 32    
+    },
+    "dazzling gleam": {
+        "type": "fairy",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp": 16    
+    },
+    "air slash": {
+        "type": "flying",
+        "category": "special",
+        "power": 75,
+        "accuracy": 95,
+        "pp": 24,
+        "flinchchance": 0.3    
+    },
+    "close combat": {
+        "type": "fighting",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp": 8    
+    },
+    "extreme speed": {
+        "type":"normal",
+        "category":"physical",
+        "power":80,
+        "accuracy":100,
+        "pp":8,
+        "priority":2
+    },
+    "psychic fangs": {
+        "type":"psychic",
+        "category":"physical",
+        "power":85,
+        "accuracy":100,
+        "pp":16
+    },
+    "bullet punch": {
+        "type":"steel",
+        "category":"physical",
+        "power":40,
+        "accuracy":100,
+        "pp":48,
+        "priority":1
+    },
+    "iron head": {
+        "type":"steel",
+        "category":"physical",
+        "power":80,
+        "accuracy":100,
+        "pp":24,
+        "flinchchance": 0.3
+    },
+    "will-o-wisp": {
+        "type": "fire",
+        "category":"status",
+        "power":0,
+        "accuracy":85,
+        "pp":24
+    },
+    "flip turn": {
+        "type": "water",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 100,
+        "pp":32,
+        "switchmove": true
+    },
+    "scald": {
+        "type": "water",
+        "category":"special",
+        "power":80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "protect": {
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16,
+        "priority":4
+    },
+    "wish": {
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy":100,
+        "pp":16
+    },
+    "body slam": {
+        "type": "normal",
+        "category": "physical",
+        "power":85,
+        "accuracy":100,
+        "pp":24
+    },
+    "mirror coat": {
+        "type": "psychic",
+        "category": "special",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32,
+        "priority":-5
+    },
+    "play rough": {
+        "type": "fairy",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 90,
+        "pp":16
+    },
+    "whirlpool": {
+        "type": "water",
+        "category": "special",
+        "power": 35,
+        "accuracy": 85,
+        "pp":24
+    },
+    "bitter blade":{
+        "type": "fire",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "shadow sneak":{
+        "type": "ghost",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":48,
+        "priority":1
+    },
+    "poltergeist":{
+        "type": "ghost",
+        "category": "physical",
+        "power": 110,
+        "accuracy": 90,
+        "pp":8
+    },
+    "swords dance": {
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy":100,
+        "pp":32
+    },
+    "taunt": {
+        "type": "dark",
+        "category": "status",
+        "power": 0,
+        "accuracy":100,
+        "pp":32
+    },
+    "bulk up": {
+        "type": "fighting",
+        "category": "status",
+        "power": 0,
+        "accuracy":100,
+        "pp":32
+    },
+    "pyro ball":{
+        "type": "fire",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 90,
+        "pp":8
+    },
+    "u-turn": {
+        "type": "bug",
+        "category": "physical",
+        "power": 70,
+        "accuracy": 100,
+        "pp":32,
+        "switchmove": true
+    },
+    "sucker punch": {
+        "type": "dark",
+        "category": "physical",
+        "power": 70,
+        "accuracy": 100,
+        "pp":8,
+        "priority": 1
+    },
+    "moonblast":{
+        "type": "fairy",
+        "category": "special",
+        "power": 95,
+        "accuracy": 100,
+        "pp":24
+    },
+    "thunder wave":{
+        "type": "electric",
+        "category": "status",
+        "power": 0,
+        "accuracy": 90,
+        "pp":32
+    },
+    "moonlight":{
+        "type": "fairy",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "stealth rock":{
+        "type": "rock",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "calm mind":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "knock off": {
+        "type": "dark",
+        "category": "physical",
+        "power": 65,
+        "accuracy": 100,
+        "pp":32
+    },
+    "brave bird": {
+        "type": "flying",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":24
+    },
+    "body press": {
+        "type": "fighting",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "defog":{
+        "type": "flying",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24
+    },
+    "dark pulse":{
+        "type": "dark",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24,
+        "flinchchance":0.2
+    },
+    "ice beam":{
+        "type": "ice",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "nasty plot":{
+        "type": "dark",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "focus blast":{
+        "type": "fighting",
+        "category": "special",
+        "power": 120,
+        "accuracy": 70,
+        "pp":8
+    },
+    "psycho boost":{
+        "type": "psychic",
+        "category": "special",
+        "power": 140,
+        "accuracy": 90,
+        "pp":8
+    },
+    "superpower":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "shadow ball":{
+        "type": "ghost",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "psychic noise":{
+        "type": "psychic",
+        "category": "special",
+        "power": 75,
+        "accuracy": 100,
+        "pp":16,
+        "soundbased":true
+    },
+    "reflect":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "light screen":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "spikes":{
+        "type": "ground",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "waterfall":{
+        "type": "water",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24,
+        "flinchchance":0.2
+    },
+    "rest":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24,
+        "flinchchance":0.2
+    },
+    "curse":{
+        "type": "ghost",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "liquidation":{
+        "type": "water",
+        "category": "physical",
+        "power": 85,
+        "accuracy": 100,
+        "pp":16
+    },
+    "dragon darts":{
+        "type": "dragon",
+        "category": "physical",
+        "power": 50,
+        "accuracy": 100,
+        "pp":16,
+        "minhit": 2,
+        "maxhit": 2
+    },
+    "hex":{
+        "type": "ghost",
+        "category": "special",
+        "power": 65,
+        "accuracy": 100,
+        "pp":16
+    },
+    "draco meteor":{
+        "type": "dragon",
+        "category": "special",
+        "power": 130,
+        "accuracy": 90,
+        "pp":8
+    },
+    "flamethrower":{
+        "type": "fire",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":24
+    },
+    "tera blast":{
+        "type": "normal",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "fire blast":{
+        "type": "fire",
+        "category": "special",
+        "power": 110,
+        "accuracy": 85,
+        "pp":8
+    },
+    "ice spinner":{
+        "type": "ice",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "scale shot":{
+        "type": "dragon",
+        "category": "physical",
+        "power": 25,
+        "accuracy": 90,
+        "pp":32,
+        "minhit":2,
+        "maxhit":5
+    },
+    "mystical fire":{
+        "type": "fire",
+        "category": "special",
+        "power": 75,
+        "accuracy": 100,
+        "pp":16
+    },
+    "encore":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "recover":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "psychic":{
+        "type": "psychic",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "bug buzz":{
+        "type": "bug",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16,
+        "soundbased":true
+    },
+    "outrage":{
+        "type": "dragon",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":16
+    },
+    "giga drain":{
+        "type": "grass",
+        "category": "special",
+        "power": 75,
+        "accuracy": 100,
+        "pp":16
+    },
+    "leaf blade":{
+        "type": "grass",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "thunderbolt":{
+        "type": "electric",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":24
+    },
+    "volt switch":{
+        "type": "electric",
+        "category": "special",
+        "power": 70,
+        "accuracy": 100,
+        "pp":16,
+        "switchmove": true
+    },
+    "flash cannon":{
+        "type": "steel",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "sludge wave":{
+        "type": "poison",
+        "category": "special",
+        "power": 95,
+        "accuracy": 100,
+        "pp":16
+    },
+    "draining kiss":{
+        "type": "fairy",
+        "category": "special",
+        "power": 50,
+        "accuracy": 100,
+        "pp":16
+    },
+    "dragon tail": {
+        "type":"dragon",
+        "category":"physical",
+        "power":60,
+        "accuracy":90,
+        "pp":16,
+        "priority":-6,
+        "switchout": true
+    },
+    "healing wish":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "salt cure":{
+        "type": "rock",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":24
+    },
+    "iron defense":{
+        "type": "steel",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24
+    },
+    "make it rain":{
+        "type": "steel",
+        "category": "special",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "power gem":{
+        "type": "rock",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":32
+    },
+    "meteor beam":{
+        "type": "rock",
+        "category": "special",
+        "power": 120,
+        "accuracy": 90,
+        "pp":16,
+        "twoturn": true
+    },
+    "mud shot":{
+        "type": "ground",
+        "category": "special",
+        "power": 55,
+        "accuracy": 95,
+        "pp":24
+    },
+    "facade":{
+        "type": "normal",
+        "category": "physical",
+        "power": 70,
+        "accuracy": 100,
+        "pp":32
+    },
+    "toxic":{
+        "type": "poison",
+        "category": "status",
+        "power": 0,
+        "accuracy": 90,
+        "pp":16
+    },
+    "headlong rush":{
+        "type": "ground",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "rapid spin":{
+        "type": "normal",
+        "category": "physical",
+        "power": 50,
+        "accuracy": 100,
+        "pp":64
+    },
+    "nuzzle":{
+        "type": "electric",
+        "category": "physical",
+        "power": 20,
+        "accuracy": 100,
+        "pp":32
+    },
+    "pain split":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "psyshock":{
+        "type": "psychic",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "trick room":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8,
+        "priority":-7
+    },
+    "magma storm":{
+        "type": "fire",
+        "category": "special",
+        "power": 100,
+        "accuracy": 75,
+        "pp":8
+    },
+    "tachyon cutter":{
+        "type": "steel",
+        "category": "special",
+        "power": 50,
+        "accuracy": 100,
+        "pp":16,
+        "minhit": 2,
+        "maxhit": 2
+    },
+    "firey dance":{
+        "type": "fire",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "steel beam":{
+        "type": "steel",
+        "category": "special",
+        "power": 140,
+        "accuracy": 95,
+        "pp":8
+    },
+    "kowtow cleave":{
+        "type": "dark",
+        "category": "special",
+        "power": 85,
+        "accuracy": 100,
+        "pp":16
+    },
+    "freeze-dry":{
+        "type": "ice",
+        "category": "special",
+        "power": 70,
+        "accuracy": 100,
+        "pp":32
+    },
+    "icicle spear":{
+        "type": "ice",
+        "category": "physical",
+        "power": 25,
+        "accuracy": 100,
+        "pp":48,
+        "minhit": 2,
+        "maxhit": 5
+    },
+    "roar":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32,
+        "priority": -6,
+        "switchout": true,
+        "soundbased":true
+    },
+    "ivy cudgel":{
+        "type": "grass",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp":16
+    },
+    "power whip":{
+        "type": "grass",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 85,
+        "pp":16
+    },
+    "malignant chain":{
+        "type": "poison",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "foul play":{
+        "type": "dark",
+        "category": "physical",
+        "power": 95,
+        "accuracy": 100,
+        "pp":24
+    },
+    "parting shot":{
+        "type": "dark",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32,
+        "switchmove":true,
+        "soundbased":true
+    },
+    "surf":{
+        "type": "water",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":24
+    },
+    "thunderclap":{
+        "type": "electric",
+        "category": "special",
+        "power": 70,
+        "accuracy": 100,
+        "pp":8,
+        "priority": 1
+    },
+    "dragon pulse":{
+        "type": "dragon",
+        "category": "special",
+        "power": 85,
+        "accuracy": 100,
+        "pp":16
+    },
+    "wood hammer":{
+        "type": "grass",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":24
+    },
+    "grassy glide":{
+        "type": "grass",
+        "category": "physical",
+        "power": 55,
+        "accuracy": 100,
+        "pp":32
+    },
+    "ceaseless edge":{
+        "type": "dark",
+        "category": "physical",
+        "power": 65,
+        "accuracy": 90,
+        "pp":24
+    },
+    "razor shell":{
+        "type": "water",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 95,
+        "pp":16
+    },
+    "aqua jet":{
+        "type": "water",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":32,
+        "priority":1
+    },
+    "whirlwind":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32,
+        "priority": -6,
+        "switchout": true
+    },
+    "chilly reception":{
+        "type": "ice",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16,
+        "switchmove": true
+    },
+    "ruination":{
+        "type": "dark",
+        "category": "special",
+        "power": 0,
+        "accuracy": 90,
+        "pp":16
+    },
+    "bleakwind storm":{
+        "type": "flying",
+        "category": "special",
+        "power": 100,
+        "accuracy": 80,
+        "pp":16
+    },
+    "heat wave":{
+        "type": "fire",
+        "category": "special",
+        "power": 95,
+        "accuracy": 90,
+        "pp":16
+    },
+    "solar beam":{
+        "type": "grass",
+        "category": "special",
+        "power": 120,
+        "accuracy": 100,
+        "pp":16,
+        "twoturn": true
+    },
+    "solar blade":{
+        "type": "grass",
+        "category": "physical",
+        "power": 125,
+        "accuracy": 100,
+        "pp":16,
+        "twoturn": true
+    },
+    "hurricane":{
+        "type": "flying",
+        "category": "special",
+        "power": 110,
+        "accuracy": 70,
+        "pp":16
+    },
+    "wildbolt storm":{
+        "type": "electric",
+        "category": "special",
+        "power": 100,
+        "accuracy": 80,
+        "pp":16
+    },
+    "sandsear storm":{
+        "type": "ground",
+        "category": "special",
+        "power": 100,
+        "accuracy": 80,
+        "pp":16
+    },
+    "thunder":{
+        "type": "electric",
+        "category": "special",
+        "power": 110,
+        "accuracy": 70,
+        "pp":16
+    },
+    "weather ball":{
+        "type": "normal",
+        "category": "special",
+        "power": 50,
+        "accuracy": 100,
+        "pp":16
+    },
+    "synthesis":{
+        "type": "grass",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "morning sun":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "hydro steam":{
+        "type": "water",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "growth":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "electro shot":{
+        "type": "electric",
+        "category": "special",
+        "power": 120,
+        "accuracy": 100,
+        "pp":16,
+        "twoturn": true
+    },
+    "crunch":{
+        "type": "dark",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "flare blitz":{
+        "type": "fire",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":24
+    },
+    "fire fang":{
+        "type": "fire",
+        "category": "physical",
+        "power": 65,
+        "accuracy": 95,
+        "pp":24,
+        "flinchchance":0.1
+    },
+    "drain punch":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp":16
+    },
+    "hyperspace fury":{
+        "type": "dark",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "feint":{
+        "type": "normal",
+        "category": "physical",
+        "power": 30,
+        "accuracy": 100,
+        "pp":16,
+        "priority": 2
+    },
+    "hyperspace hole":{
+        "type": "psychic",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":8
+    },
+    "phantom force":{
+        "type": "ghost",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "shadow force":{
+        "type": "ghost",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "mighty cleave":{
+        "type": "rock",
+        "category": "physical",
+        "power": 95,
+        "accuracy": 100,
+        "pp":8
+    },
+    "hyper drill":{
+        "type": "normal",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "boomburst":{
+        "type": "normal",
+        "category": "special",
+        "power": 140,
+        "accuracy": 100,
+        "pp":16,
+        "soundbased":true
+    },
+    "clanging scales":{
+        "type": "dragon",
+        "category": "special",
+        "power": 110,
+        "accuracy": 100,
+        "pp":8,
+        "soundbased":true
+    },
+    "clangorous soul":{
+        "type": "dragon",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8,
+        "soundbased":true
+    },
+    "power trip":{
+        "type": "dark",
+        "category": "physical",
+        "power": 20,
+        "accuracy": 100,
+        "pp":16
+    },
+    "stored power":{
+        "type": "psychic",
+        "category": "special",
+        "power": 20,
+        "accuracy": 100,
+        "pp":16
+    },
+    "aura sphere":{
+        "type": "fighting",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":32
+    },
+    "flower trick":{
+        "type": "grass",
+        "category": "physical",
+        "power": 70,
+        "accuracy": 100,
+        "pp":16
+    },
+    "triple axel":{
+        "type": "ice",
+        "category": "physical",
+        "power": 20,
+        "accuracy": 100,
+        "pp":16
+    },
+    "firey wrath":{
+        "type": "dark",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16,
+        "flinchchance":0.2
+    },
+    "agility":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":48
+    },
+    "trailblaze":{
+        "type":"grass",
+        "category":"physical",
+        "power":50,
+        "accuracy":100,
+        "pp":32
+    },
+    "gunk shot":{
+        "type": "poison",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 80,
+        "pp":8
+    },
+     "shell smash":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24
+    },
+     "strength sap":{
+        "type": "grass",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+     "aqua step":{
+        "type": "water",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "jungle healing":{
+        "type": "grass",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "head smash":{
+        "type": "rock",
+        "category": "physical",
+        "power": 150,
+        "accuracy": 80,
+        "pp":8
+    },
+    "belly drum":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "amnesia":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "poison jab":{
+        "type": "poison",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":32
+    },
+    "mach punch":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":48,
+        "priority":1
+    },
+    "rock tomb":{
+        "type": "rock",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 95,
+        "pp":24
+    },
+    "beat up":{
+        "type": "dark",
+        "category": "physical",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "hydro pump":{
+        "type": "water",
+        "category": "special",
+        "power": 110,
+        "accuracy": 80,
+        "pp":8
+    },
+    "water shuriken":{
+        "type": "water",
+        "category": "special",
+        "power": 15,
+        "accuracy": 100,
+        "pp":32,
+        "priority":1,
+        "minhit":2,
+        "maxhit":5
+    },
+    "fickle beam":{
+        "type": "dragon",
+        "category": "special",
+        "power": 104,
+        "accuracy": 100,
+        "pp":8
+    },
+    "leaf storm":{
+        "type": "grass",
+        "category": "special",
+        "power": 130,
+        "accuracy": 90,
+        "pp":8
+    },
+    "vacuum wave":{
+        "type": "fighting",
+        "category": "special",
+        "power": 40,
+        "accuracy": 100,
+        "pp":48,
+        "priority":1
+    },
+    "secret sword":{
+        "type": "fighting",
+        "category": "special",
+        "power": 85,
+        "accuracy": 100,
+        "pp":16
+    },
+    "icy wind":{
+        "type": "ice",
+        "category": "special",
+        "power": 55,
+        "accuracy": 95,
+        "pp":24
+    },
+    "luster purge":{
+        "type": "psychic",
+        "category": "special",
+        "power": 95,
+        "accuracy": 100,
+        "pp":8
+    },
+    "first impression":{
+        "type": "bug",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16,
+        "priority":2
+    },
+    "leech life":{
+        "type": "bug",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "leech seed":{
+        "type": "grass",
+        "category": "status",
+        "power": 0,
+        "accuracy": 90,
+        "pp":16
+    },
+    "tail glow":{
+        "type": "bug",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "alluring voice":{
+        "type": "fairy",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "acid armor":{
+        "type": "poison",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "take heart":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24
+    },
+    "energy ball":{
+        "type": "grass",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "explosion":{
+        "type": "normal",
+        "category": "physical",
+        "power": 250,
+        "accuracy": 100,
+        "pp":8
+    },
+    "high horsepower":{
+        "type": "ground",
+        "category": "physical",
+        "power": 95,
+        "accuracy": 95,
+        "pp":16
+    },
+    "temper flare":{
+        "type": "fire",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp":16
+    },
+    "shift gear":{
+        "type": "steel",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "matcha gotcha":{
+        "type": "grass",
+        "category": "special",
+        "power": 80,
+        "accuracy": 90,
+        "pp":24
+    },
+    "stun spore":{
+        "type": "grass",
+        "category": "status",
+        "power": 0,
+        "accuracy": 75,
+        "pp":48
+    },
+    "torch song":{
+        "type": "fire",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "slack off":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "flame charge":{
+        "type": "fire",
+        "category": "physical",
+        "power": 50,
+        "accuracy": 100,
+        "pp":32
+    },
+    "gigaton hammer":{
+        "type": "steel",
+        "category": "physical",
+        "power": 160,
+        "accuracy": 100,
+        "pp":8
+    },
+    "toxic spikes":{
+        "type": "poison",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "haze":{
+        "type": "ice",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":48
+    },
+    "infestation":{
+        "type": "bug",
+        "category": "special",
+        "power": 20,
+        "accuracy": 100,
+        "pp":32
+    },
+    "ice shard":{
+        "type": "ice",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":48,
+        "priority":1
+    },
+    "judgement":{
+        "type": "normal",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":16
+    },
+    "dragon claw":{
+        "type": "dragon",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "supercell slam":{
+        "type": "electric",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 95,
+        "pp":24
+    },
+    "cosmic power":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "icicle crash":{
+        "type": "ice",
+        "category": "physical",
+        "power": 85,
+        "accuracy": 90,
+        "pp":16,
+        "flinchchance":0.3
+    },
+    "glacial lance":{
+        "type": "ice",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "overheat":{
+        "type": "fire",
+        "category": "special",
+        "power": 130,
+        "accuracy": 90,
+        "pp":8
+    },
+    "rock slide":{
+        "type": "rock",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 90,
+        "pp":16,
+        "flinchchance":0.3
+    },
+    "dynamax cannon":{
+        "type": "dragon",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "precipice blades":{
+        "type": "ground",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 85,
+        "pp":16
+    },
+    "sacred fire":{
+        "type": "fire",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 95,
+        "pp":8
+    },
+    "origin pulse":{
+        "type": "water",
+        "category": "special",
+        "power": 110,
+        "accuracy": 85,
+        "pp":8
+    },
+    "fusion bolt":{
+        "type": "electric",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "fusion flare":{
+        "type": "fire",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "aeroblast":{
+        "type": "flying",
+        "category": "special",
+        "power": 100,
+        "accuracy": 95,
+        "pp":8
+    },
+    "moongeist beam":{
+        "type": "ghost",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "fleur cannon":{
+        "type": "fairy",
+        "category": "special",
+        "power": 130,
+        "accuracy": 90,
+        "pp":8
+    },
+    "psystrike":{
+        "type": "psychic",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":16
+    },
+    "sunsteel strike":{
+        "type": "steel",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "jet punch":{
+        "type": "water",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 100,
+        "pp":24,
+        "priority":1
+    },
+    "wave crash":{
+        "type": "water",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":16
+    },
+    "zen headbutt":{
+        "type": "psychic",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 90,
+        "pp":24,
+        "flinchchance":0.2
+    },
+    "spacial rend":{
+        "type": "dragon",
+        "category": "special",
+        "power": 100,
+        "accuracy": 95,
+        "pp":8
+    },
+    "dragon ascent":{
+        "type": "dragon",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "blue flare":{
+        "type": "fire",
+        "category": "special",
+        "power": 130,
+        "accuracy": 85,
+        "pp":8
+    },
+    "acrobatics":{
+        "type": "fire",
+        "category": "physical",
+        "power": 55,
+        "accuracy": 100,
+        "pp":24
+    },
+    "seed flare":{
+        "type": "grass",
+        "category": "special",
+        "power": 120,
+        "accuracy": 85,
+        "pp":8
+    },
+    "throat chop":{
+        "type": "dark",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "teleport":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32,
+        "priority":-6
+    },
+    "blood moon":{
+        "type": "normal",
+        "category": "special",
+        "power": 140,
+        "accuracy": 100,
+        "pp":8
+    },
+    "hyper voice":{
+        "type": "normal",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16,
+        "soundbased":true
+    },
+    "wicked blow":{
+        "type": "dark",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp":8
+    },
+    "surging strikes":{
+        "type": "water",
+        "category": "physical",
+        "power": 25,
+        "accuracy": 100,
+        "pp":8,
+        "minhit":3,
+        "maxhit":3
+    },
+    "wild charge":{
+        "type": "electric",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 100,
+        "pp":24
+    },
+    "behemoth blade":{
+        "type": "steel",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "behemoth bash":{
+        "type": "steel",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "bolt strike":{
+        "type": "electric",
+        "category": "physical",
+        "power": 130,
+        "accuracy": 85,
+        "pp":8
+    },
+    "astral barrage":{
+        "type": "ghost",
+        "category": "special",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "electro drift":{
+        "type": "electric",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "psyblade":{
+        "type": "psychic",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "revelation dance":{
+        "type": "normal",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":24
+    },
+    "glare":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":48
+    },
+    "steam eruption":{
+        "type": "water",
+        "category": "special",
+        "power": 110,
+        "accuracy": 95,
+        "pp":8
+    },
+    "armor cannon":{
+        "type": "fire",
+        "category": "special",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "seismic toss":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "soft-boiled":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "crabhammer":{
+        "type": "water",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 90,
+        "pp":16
+    },
+    "diamond storm":{
+        "type": "rock",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 95,
+        "pp":8
+    },
+    "stomping tantrum":{
+        "type": "ground",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp":16
+    },
+    "psycho cut":{
+        "type": "psychic",
+        "category": "physical",
+        "power": 70,
+        "accuracy": 100,
+        "pp":32
+    },
+    "sacred sword":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 100,
+        "pp":24
+    },
+    "ice fang":{
+        "type": "ice",
+        "category": "physical",
+        "power": 65,
+        "accuracy": 95,
+        "pp":24,
+        "flinchchance":0.1
+    },
+    "x-scissor":{
+        "type": "bug",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "stone axe":{
+        "type": "rock",
+        "category": "physical",
+        "power": 65,
+        "accuracy": 90,
+        "pp":24
+    },
+    "accelerock":{
+        "type": "rock",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":32,
+        "priority":1
+    },
+    "discharge":{
+        "type": "electric",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "population bomb":{
+        "type": "normal",
+        "category": "physical",
+        "power": 20,
+        "accuracy": 100,
+        "pp":16
+    },
+    "bite":{
+        "type": "dark",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 100,
+        "pp":40,
+        "flinchchance":0.3
+    },
+    "tidy up":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "misty explosion":{
+        "type": "fairy",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "destiny bond":{
+        "type": "ghost",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "super fang":{
+        "type": "normal",
+        "category": "physical",
+        "power": 0,
+        "accuracy": 90,
+        "pp":16
+    },
+    "drill run":{
+        "type": "ground",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 95,
+        "pp":16
+    },
+    "lunar dance":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "meteor mash":{
+        "type": "steel",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 90,
+        "pp":16
+    },
+    "photon geyser":{
+        "type": "psychic",
+        "category": "special",
+        "power": 100,
+        "accuracy": 100,
+        "pp":8
+    },
+    "perish song":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8,
+        "soundbased":true
+    },
+    "quick attack":{
+        "type": "normal",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":48,
+        "priority":1
+    },
+    "rock blast":{
+        "type": "rock",
+        "category": "physical",
+        "power": 25,
+        "accuracy": 90,
+        "pp":16,
+        "minhit":2,
+        "maxhit":5
+    },
+    "fire spin":{
+        "type": "fire",
+        "category": "special",
+        "power": 35,
+        "accuracy": 85,
+        "pp":24
+    },
+    "sticky web":{
+        "type": "bug",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "endeavor":{
+        "type": "normal",
+        "category": "physical",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "lunge":{
+        "type": "bug",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "freezing glare":{
+        "type": "psychic",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "avalanche":{
+        "type": "ice",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 100,
+        "pp":16,
+        "priority":-4
+    },
+    "muddy water":{
+        "type": "water",
+        "category": "special",
+        "power": 90,
+        "accuracy": 85,
+        "pp":16
+    },
+    "night shade":{
+        "type": "ghost",
+        "category": "special",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24
+    },
+    "seed bomb":{
+        "type": "grass",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "aerial ace":{
+        "type": "flying",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 100,
+        "pp":32
+    },
+    "bullet seed":{
+        "type": "grass",
+        "category": "special",
+        "power": 25,
+        "accuracy": 100,
+        "pp":48,
+        "minhit":2,
+        "maxhit":5
+    },
+    "tail slap":{
+        "type": "normal",
+        "category": "physical",
+        "power": 25,
+        "accuracy": 85,
+        "pp":16,
+        "minhit":2,
+        "maxhit":5
+    },
+    "barb barrage":{
+        "type": "poison",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 100,
+        "pp":16
+    },
+    "tailwind":{
+        "type": "flying",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24
+    },
+    "dual wingbeat":{
+        "type": "flying",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 90,
+        "pp":16,
+        "minhit":2,
+        "maxhit":2
+    },
+    "shell side arm":{
+        "type": "poison",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16
+    },
+    "rain dance":{
+        "type": "water",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "hammer arm":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 90,
+        "pp":16
+    },
+    "overdrive":{
+        "type": "electric",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "expanding force":{
+        "type": "psychic",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "fake out":{
+        "type": "normal",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp":16,
+        "flinchchance":1
+    },
+    "double hit":{
+        "type": "normal",
+        "category": "physical",
+        "power": 35,
+        "accuracy": 90,
+        "pp":16,
+        "minhit":2,
+        "maxhit":2
+    },
+    "raging fury":{
+        "type": "fire",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":16
+    },
+    "mountain gale":{
+        "type": "ice",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 85,
+        "pp":16,
+        "flinchchance":0.3
+    },
+    "triple arrows":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 90,
+        "accuracy": 100,
+        "pp":16,
+        "flinchchance":0.3
+    },
+    "coil":{
+        "type": "poison",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "dynamic punch":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 50,
+        "pp":8
+    },
+    "acid spray":{
+        "type": "poison",
+        "category": "special",
+        "power": 40,
+        "accuracy": 100,
+        "pp":32
+    },
+    "spirit break":{
+        "type": "fairy",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp":24
+    },
+    "aurora veil":{
+        "type": "ice",
+        "category": "status",
+        "power": 60,
+        "accuracy": 100,
+        "pp":32
+    },
+    "blizzard":{
+        "type": "ice",
+        "category": "special",
+        "power": 110,
+        "accuracy": 70,
+        "pp":8
+    },
+    "snowscape":{
+        "type": "ice",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "shore up":{
+        "type": "ground",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "scorching sands":{
+        "type": "ground",
+        "category": "special",
+        "power": 70,
+        "accuracy": 100,
+        "pp":16
+    },
+    "double shock":{
+        "type": "electric",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":8
+    },
+    "dragon energy":{
+        "type": "dragon",
+        "category": "special",
+        "power": 150,
+        "accuracy": 100,
+        "pp":8
+    },
+    "eruption":{
+        "type": "fire",
+        "category": "special",
+        "power": 150,
+        "accuracy": 100,
+        "pp":8
+    },
+    "water spout":{
+        "type": "water",
+        "category": "special",
+        "power": 150,
+        "accuracy": 100,
+        "pp":8
+    },
+    "lava plume":{
+        "type": "fire",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":24
+    },
+    "infernal parade":{
+        "type": "ghost",
+        "category": "special",
+        "power": 60,
+        "accuracy": 100,
+        "pp":24
+    },
+    "tri attack":{
+        "type": "normal",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "apple acid":{
+        "type": "grass",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "sky attack":{
+        "type": "flying",
+        "category": "physical",
+        "power": 140,
+        "accuracy": 90,
+        "pp":8,
+        "twoturn":true,
+        "flinchchance":0.3
+    },
+    "water pulse":{
+        "type": "water",
+        "category": "special",
+        "power": 60,
+        "accuracy": 100,
+        "pp":32
+    },
+    "ice hammer":{
+        "type": "ice",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 90,
+        "pp":16
+    },
+    "brick break":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp":16
+    },
+    "charm":{
+        "type": "fairy",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":32
+    },
+    "double-edge":{
+        "type": "normal",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp":24
+    },
+    "electric terrain":{
+        "type": "electric",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "grassy terrain":{
+        "type": "grass",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "psychic terrain":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "sunny day":{
+        "type": "fire",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "sandstorm":{
+        "type": "rock",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "bulldoze":{
+        "type": "ground",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 100,
+        "pp":32
+    },
+    "pounce":{
+        "type": "bug",
+        "category": "physical",
+        "power": 50,
+        "accuracy": 100,
+        "pp":32
+    },
+    "aura wheel":{
+        "type": "electric",
+        "category": "physical",
+        "power": 110,
+        "accuracy": 100,
+        "pp":16
+    },
+    "iron tail":{
+        "type": "steel",
+        "category": "physical",
+        "power": 100,
+        "accuracy": 75,
+        "pp":24
+    },
+    "megahorn":{
+        "type": "bug",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 85,
+        "pp":16
+    },
+    "circle throw":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 60,
+        "accuracy": 90,
+        "pp":16,
+        "switchout":true
+    },
+    "aqua cutter":{
+        "type": "water",
+        "category": "physical",
+        "power": 70,
+        "accuracy": 100,
+        "pp":32
+    },
+    "filet away":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":16
+    },
+    "spore":{
+        "type": "grass",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":24
+    },
+    "heal bell":{
+        "type": "normal",
+        "category": "status",
+        "power": 0,
+        "accuracy": 100,
+        "pp":8
+    },
+    "esper wing":{
+        "type": "psychic",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp":16
+    },
+    "hypnosis":{
+        "type": "psychic",
+        "category": "status",
+        "power": 0,
+        "accuracy": 70,
+        "pp":32
+    },
+    "pollen puff":{
+        "type": "bug",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp":24
+    },
+    "high jump kick":{
+        "type": "fighting",
+        "category": "physical",
+        "power": 130,
+        "accuracy": 90,
+        "pp":16
+    }
+}
